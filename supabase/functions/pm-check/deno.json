@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "postgres": "npm:postgres@3.4.5",
+    "linkedom": "npm:linkedom@0.18.9"
+  }
+}

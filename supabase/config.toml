@@ -1,0 +1,13 @@
+project_id = "YOUR-PROJECT-REF"
+
+[functions.pm-check]
+verify_jwt = false
+
+[functions.pm-resolve]
+verify_jwt = false
+
+[functions.pm-telegram]
+verify_jwt = false
+
+[functions.pm-api]
+verify_jwt = true
