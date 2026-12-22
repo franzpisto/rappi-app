@@ -1,0 +1,13 @@
+{
+  "name": "rappi",
+  "short_name": "rappi",
+  "lang": "it",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "icons": [
+    { "src": "/rappi-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/rappi-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
