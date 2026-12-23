@@ -2,6 +2,14 @@
 
 A personal price tracker for online shops. You add the shops yourself: any shop whose pages carry standard product data (JSON-LD) can work. Follow a product, see its price history across shops, and get a Telegram message when it drops.
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/list-dark.webp"><img src="docs/list.webp" alt="Products" width="32%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/product-dark.webp"><img src="docs/product.webp" alt="Price history" width="32%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/alerts-dark.webp"><img src="docs/alerts.webp" alt="Alerts" width="32%"></picture>
+</p>
+
+<sub>Sample data. The app is in Italian; the texts in these pictures are translated.</sub>
+
 ## What it does
 
 - Add a product by name or link, and find it in several shops
